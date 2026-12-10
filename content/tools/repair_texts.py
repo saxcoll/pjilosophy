@@ -99,7 +99,12 @@ def split_by_patterns(text: str, specs: list[tuple[str, str, str, str]], cap: in
     sections = []
     for i, (start, sid, loc, head) in enumerate(cleaned):
         end = cleaned[i + 1][0] if i + 1 < len(cleaned) else len(text)
-        paras = paragraphs(text[start:end])[:cap]
+        paras = paragraphs(text[start:end])
+        # `cap` used to cut sections short, which silently dropped the end of
+        # chapters (and all of them when the slice began in a contents page).
+        # A long section now means the end marker is wrong: fix the pattern.
+        if len(paras) > cap:
+            print(f"  warning: {sid} has {len(paras)} paragraphs (> {cap}); check its end")
         if paras:
             sections.append({"id": sid, "locator": loc, "heading": head, "paragraphs": paras})
     return sections
@@ -525,7 +530,10 @@ def main() -> None:
     except Exception as err:
         print("FAIL plotinus", err)
 
-    # Trim a few remaining giants in place if still huge
+    # This step used to cut the sections below to their first N paragraphs.
+    # Where a section had started in a contents page, that kept the contents
+    # and threw the reading away (Hobbes, Smith, Boethius, Moore, Hume's
+    # Treatise...). It now only reports oversized sections.
     for name, cap in [
         ("maimonides-guide", 80),
         ("hume-treatise", 60),
@@ -543,14 +551,10 @@ def main() -> None:
         if not path.exists():
             continue
         data = json.loads(path.read_text(encoding="utf-8"))
-        changed = False
         for sec in data.get("sections") or []:
-            if len(sec.get("paragraphs") or []) > cap:
-                sec["paragraphs"] = sec["paragraphs"][:cap]
-                changed = True
-        if changed:
-            path.write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-            print(f"  trimmed {name}")
+            n = len(sec.get("paragraphs") or [])
+            if n > cap:
+                print(f"  warning: {name}/{sec.get('id')} has {n} paragraphs (> {cap}); check its end")
 
 
 if __name__ == "__main__":

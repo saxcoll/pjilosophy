@@ -13,9 +13,9 @@
   "attribution": "Plato, Euthyphro, trans. Benjamin Jowett. Public domain. Source: Project Gutenberg.",
   "sections": [
     {
-      "id": "full",
-      "locator": "Stephanus 2a–16a",
-      "heading": "Euthyphro",
+      "id": "intro",
+      "locator": "Translator’s introduction (Jowett), not part of the sitting",
+      "heading": "Introduction (Jowett)",
       "paragraphs": [
         "In the Meno, Anytus had parted from Socrates with the significant words: 'That in any city, and particularly in the city of Athens, it is easier to do men harm than to do them good;' and Socrates was anticipating another opportunity of talking with him. In the Euthyphro, Socrates is awaiting his trial for impiety. But before the trial begins, Plato would like to put the world on their trial, and convince them of ignorance in that very matter touching which Socrates is accused. An incident which may perhaps really have occurred in the family of Euthyphro, a learned Athenian diviner and soothsayer, furnishes the occasion of the discussion.",
         "This Euthyphro and Socrates are represented as meeting in the porch of the King Archon. (Compare Theaet.) Both have legal business in hand. Socrates is defendant in a suit for impiety which Meletus has brought against him (it is remarked by the way that he is not a likely man himself to have brought a suit against another); and Euthyphro too is plaintiff in an action for murder, which he has brought against his own father. The latter has originated in the following manner:--A poor dependant of the family had slain one of their domestic slaves in Naxos. The guilty person was bound and thrown into a ditch by the command of Euthyphro's father, who sent to the interpreters of religion at Athens to ask what should be done with him. Before the messenger came back the criminal had died from hunger and exposure.",
@@ -34,7 +34,14 @@
         "Then follows the third and last definition, 'Piety is a part of justice.' Thus far Socrates has proceeded in placing religion on a moral foundation. He is seeking to realize the harmony of religion and morality, which the great poets Aeschylus, Sophocles, and Pindar had unconsciously anticipated, and which is the universal want of all men. To this the soothsayer adds the ceremonial element, 'attending upon the gods.' When further interrogated by Socrates as to the nature of this 'attention to the gods,' he replies, that piety is an affair of business, a science of giving and asking, and the like. Socrates points out the anthropomorphism of these notions, (compare Symp.; Republic; Politicus.) But when we expect him to go on and show that the true service of the gods is the service of the spirit and the co-operation with them in all things true and good, he stops short; this was a lesson which the soothsayer could not have been made to understand, and which every one must learn for himself.",
         "There seem to be altogether three aims or interests in this little Dialogue: (1) the dialectical development of the idea of piety; (2) the antithesis of true and false religion, which is carried to a certain extent only; (3) the defence of Socrates.",
         "The subtle connection with the Apology and the Crito; the holding back of the conclusion, as in the Charmides, Lysis, Laches, Protagoras, and other Dialogues; the deep insight into the religious world; the dramatic power and play of the two characters; the inimitable irony, are reasons for believing that the Euthyphro is a genuine Platonic writing. The spirit in which the popular representations of mythology are denounced recalls Republic II. The virtue of piety has been already mentioned as one of five in the Protagoras, but is not reckoned among the four cardinal virtues of Republic IV. The figure of Daedalus has occurred in the Meno; that of Proteus in the Euthydemus and Io. The kingly science has already appeared in the Euthydemus, and will reappear in the Republic and Statesman. But neither from these nor any other indications of similarity or difference, and still less from arguments respecting the suitableness of this little work to aid Socrates at the time of his trial or the reverse, can any evidence of the date be obtained.",
-        "EUTHYPHRO",
+        "EUTHYPHRO"
+      ]
+    },
+    {
+      "id": "dialogue",
+      "locator": "Euthyphro (Stephanus 2a–16a)",
+      "heading": "Euthyphro",
+      "paragraphs": [
         "PERSONS OF THE DIALOGUE: Socrates, Euthyphro.",
         "SCENE: The Porch of the King Archon.",
         "EUTHYPHRO: Why have you left the Lyceum, Socrates? and what are you doing in the Porch of the King Archon? Surely you cannot be concerned in a suit before the King, like myself?",
@@ -270,10 +277,7 @@
         "EUTHYPHRO: One of the two must be true.",
         "SOCRATES: Then we must begin again and ask, What is piety? That is an enquiry which I shall never be weary of pursuing as far as in me lies; and I entreat you not to scorn me, but to apply your mind to the utmost, and tell me the truth. For, if any man knows, you are he; and therefore I must detain you, like Proteus, until you tell. If you had not certainly known the nature of piety and impiety, I am confident that you would never, on behalf of a serf, have charged your aged father with murder. You would not have run such a risk of doing wrong in the sight of the gods, and you would have had too much respect for the opinions of men. I am sure, therefore, that you know the nature of piety and impiety. Speak out then, my dear Euthyphro, and do not hide your knowledge.",
         "EUTHYPHRO: Another time, Socrates; for I am in a hurry, and must go now.",
-        "SOCRATES: Alas! my companion, and will you leave me in despair? I was hoping that you would instruct me in the nature of piety and impiety; and then I might have cleared myself of Meletus and his indictment. I would have told him that I had been enlightened by Euthyphro, and had given up rash innovations and speculations, in which I indulged only through ignorance, and that now I am about to lead a better life.",
-        "*** END OF THE PROJECT GUTENBERG EBOOK EUTHYPHRO ***",
-        "Updated editions will replace the previous one—the old editions will be renamed.",
-        "Creating the works from print editions not protected by U.S. copyright law means that no one owns a United States copyright in these works, so the Foundation (and you!) can copy and distribute it in the United States without permission and without paying copyright royalties. Special rules, set forth in the General Terms of Use part of this license, apply to copying and distributing Project Gutenberg™ electronic works to protect the PROJECT GUTENBERG™ concept and trademark. Project Gutenberg is a registered trademark, and may not be used if you charge for an eBook, except by following the terms of the trademark license, including paying royalties for use of the Project Gutenberg trademark. If you do no"
+        "SOCRATES: Alas! my companion, and will you leave me in despair? I was hoping that you would instruct me in the nature of piety and impiety; and then I might have cleared myself of Meletus and his indictment. I would have told him that I had been enlightened by Euthyphro, and had given up rash innovations and speculations, in which I indulged only through ignorance, and that now I am about to lead a better life."
       ]
     }
   ]
