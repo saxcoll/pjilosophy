@@ -123,7 +123,7 @@ def era_empiricism():
                         "An Essay Concerning Human Understanding",
                         "n/a (English original)",
                         "Book I, especially chs. 1–2",
-                        "Essay Book I (hosted: I.2 onward in the file’s sections)",
+                        "Essay I.1 (introduction) and I.2 (no innate speculative principles)",
                         45,
                         "No innate speculative or practical principles. Universal consent is a bad test, and children and ‘idiots’ are a better one. "
                         "The mind begins as white paper. This is the charter of British empiricism. Descartes’ innate idea of God is in the dock.",
@@ -139,7 +139,7 @@ def era_empiricism():
                         ["locke-property"],
                         "Book II: simple ideas, and primary vs secondary qualities.",
                         src(PG, "https://www.gutenberg.org/ebooks/10615", "Book I", "PG #10615"),
-                        txt("locke-essay", "Book I", "excerpt", "i-2", "i-2"),
+                        txt("locke-essay", "Book I, chapters 1–2", "excerpt", "i-1", "i-2"),
                     ),
                     A(
                         "locke-qualities",
@@ -544,7 +544,7 @@ def era_enlightenment():
                         ["kant-cpr-prefaces"],
                         "Section II: the categorical imperative in its formulas.",
                         src(PG, "https://www.gutenberg.org/ebooks/5682", "Section I", "Abbott; PG #5682"),
-                        txt("kant-groundwork", "Preface and First Section", "excerpt", "sec-1", "sec-1"),
+                        txt("kant-groundwork", "Preface and First Section", "excerpt", "preface", "sec-1"),
                     ),
                     A(
                         "kant-groundwork-ii",

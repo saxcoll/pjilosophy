@@ -13,9 +13,9 @@
   "attribution": "Plato, Crito, trans. Benjamin Jowett. Public domain. Source: Project Gutenberg.",
   "sections": [
     {
-      "id": "full",
-      "locator": "Stephanus 43a–54e",
-      "heading": "Crito",
+      "id": "intro",
+      "locator": "Translator’s introduction (Jowett), not part of the sitting",
+      "heading": "Introduction (Jowett)",
       "paragraphs": [
         "The Crito seems intended to exhibit the character of Socrates in one light only, not as the philosopher, fulfilling a divine mission and trusting in the will of heaven, but simply as the good citizen, who having been unjustly condemned is willing to give up his life in obedience to the laws of the state...",
         "The days of Socrates are drawing to a close; the fatal ship has been seen off Sunium, as he is informed by his aged friend and contemporary Crito, who visits him before the dawn has broken; he himself has been warned in a dream that on the third day he must depart. Time is precious, and Crito has come early in order to gain his consent to a plan of escape. This can be easily accomplished by his friends, who will incur no danger in making the attempt to save him, but will be disgraced for ever if they allow him to perish. He should think of his duty to his children, and not play into the hands of his enemies. Money is already provided by Crito as well as by Simmias and others, and he will have no difficulty in finding friends in Thessaly and other places.",
@@ -28,7 +28,14 @@
         "CRITO",
         "by",
         "Plato",
-        "Translated by Benjamin Jowett",
+        "Translated by Benjamin Jowett"
+      ]
+    },
+    {
+      "id": "dialogue",
+      "locator": "Crito (Stephanus 43a–54e)",
+      "heading": "Crito",
+      "paragraphs": [
         "PERSONS OF THE DIALOGUE: Socrates, Crito.",
         "SCENE: The Prison of Socrates.",
         "SOCRATES: Why have you come at this hour, Crito? it must be quite early.",
@@ -130,10 +137,7 @@
         "'Listen, then, Socrates, to us who have brought you up. Think not of life and children first, and of justice afterwards, but of justice first, that you may be justified before the princes of the world below. For neither will you nor any that belong to you be happier or holier or juster in this life, or happier in another, if you do as Crito bids. Now you depart in innocence, a sufferer and not a doer of evil; a victim, not of the laws, but of men. But if you go forth, returning evil for evil, and injury for injury, breaking the covenants and agreements which you have made with us, and wronging those whom you ought least of all to wrong, that is to say, yourself, your friends, your country, and us, we shall be angry with you while you live, and our brethren, the laws in the world below, will receive you as an enemy; for they will know that you have done your best to destroy us. Listen, then, to us and not to Crito.'",
         "This, dear Crito, is the voice which I seem to hear murmuring in my ears, like the sound of the flute in the ears of the mystic; that voice, I say, is humming in my ears, and prevents me from hearing any other. And I know that anything more which you may say will be vain. Yet speak, if you have anything to say.",
         "CRITO: I have nothing to say, Socrates.",
-        "SOCRATES: Leave me then, Crito, to fulfil the will of God, and to follow whither he leads.",
-        "*** END OF THE PROJECT GUTENBERG EBOOK CRITO ***",
-        "Updated editions will replace the previous one—the old editions will be renamed.",
-        "Creating the works from print editions not protected by U.S. copyright law means that no one owns a United States copyright in these works, so the Foundation (and you!) can copy and distribute it in the United States without permission and without paying copyright royalties. Special rules, set forth in the General Terms of Use part of this license, apply to copying and distributing Project Gutenberg™ electronic works to protect the PROJECT GUTENBERG™ concept and trademark. Project Gutenberg is a registered trademark, and may not be used if you charge for an eBook, except by following the terms of the trademark license, including paying royalties for use of the Project Gutenberg trade"
+        "SOCRATES: Leave me then, Crito, to fulfil the will of God, and to follow whither he leads."
       ]
     }
   ]

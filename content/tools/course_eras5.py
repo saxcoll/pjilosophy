@@ -63,8 +63,8 @@ def era_nineteenth():
                         "Arthur Schopenhauer",
                         "The World as Will and Idea",
                         "R. B. Haldane and J. Kemp",
-                        "Opening of Book I (world as idea) and Book II (world as will)",
-                        "World as Will and Idea, openings of Books I–II",
+                        "Book I §§1–3 (world as idea) and Book II §§17–22 (world as will)",
+                        "World as Will and Idea, Book I §§1–3 and Book II §§17–22 (Haldane and Kemp)",
                         50,
                         "The world is my idea: Kant’s objects-as-appearances, said without Kant’s remaining optimism about practical reason. "
                         "Beneath representation, will — blind striving, objectified in bodies and in nature. "
@@ -81,7 +81,7 @@ def era_nineteenth():
                         ["hegel-lordship"],
                         "Mill: a different nineteenth century — utility and the liberty of the individual.",
                         src(PG, "https://www.gutenberg.org/ebooks/38427", "Books I–II openings", "Haldane & Kemp; PG #38427"),
-                        txt("schopenhauer-will", "Books I and II openings", "excerpt", "book-i", "book-ii"),
+                        txt("schopenhauer-will", "Book I §§1–3; Book II §§17–22", "excerpt", "book-i", "book-ii"),
                     ),
                 ],
             },
@@ -99,7 +99,7 @@ def era_nineteenth():
                         "John Stuart Mill",
                         "Utilitarianism",
                         "n/a (English original)",
-                        "Chapters I–II (hosted file emphasizes II; read I in any complete edition if II assumes it)",
+                        "Chapters I–II",
                         "Utilitarianism chs. I–II",
                         50,
                         "The right act promotes happiness. Mill’s defense against ‘swine’ is qualitative: some pleasures are higher, as competent judges attest. "
@@ -117,7 +117,7 @@ def era_nineteenth():
                         ["schopenhauer-will"],
                         "On Liberty: the harm principle and individuality.",
                         src(PG, "https://www.gutenberg.org/ebooks/11224", "chs. I–II", "PG #11224"),
-                        txt("mill-utilitarianism", "Chapter II (and I if present)", "excerpt", "ch-2", "ch-2"),
+                        txt("mill-utilitarianism", "Chapters I–II", "excerpt", "ch-1", "ch-2"),
                     ),
                     A(
                         "mill-liberty-harm",

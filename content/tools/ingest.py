@@ -3,6 +3,12 @@
 
 Run from repo root:
     python3 content/tools/ingest.py
+
+Several files in content/texts were later corrected by resplit_texts.py; a
+fresh run of this script overwrites those corrections. After any run, check
+the result with `python3 scripts/validate-course.py`, which fails when a
+sitting shows a contents page, an empty section, licence text or far more
+than its assigned pages.
 """
 from __future__ import annotations
 
@@ -190,23 +196,56 @@ def gutenberg_html(ebook_id: int, file_hint: str | None = None) -> str:
     raise RuntimeError(f"gutenberg html {ebook_id}: {last}")
 
 
-def slice_by_headings(text: str, headings: list[tuple[str, str, str]]) -> list[dict]:
-    """headings: (id, locator, heading_regex_or_literal). Last slice runs to EOF."""
-    lower = text
+PG_END = re.compile(r"\*\*\*\s*END OF (THE|THIS) PROJECT GUTENBERG|^End of (the |this )?Project Gutenberg", re.I | re.M)
+
+
+def _heading_rx(heading: str) -> re.Pattern:
+    # Prefer regex if it looks like one; else literal, case-insensitive
+    try:
+        return re.compile(heading, re.I | re.M)
+    except re.error:
+        return re.compile(re.escape(heading), re.I | re.M)
+
+
+def slice_by_headings(
+    text: str,
+    headings: list[tuple[str, str, str]],
+    stop: str | None = None,
+    min_body_words: int = 150,
+) -> list[dict]:
+    """headings: (id, locator, heading_regex_or_literal).
+
+    A heading usually matches first in the book's table of contents, where the
+    next heading follows a line later. Each heading therefore takes its first
+    match that is followed by at least `min_body_words` words before any other
+    heading matches. The last slice ends at `stop` (if it matches) or at the
+    end of the Gutenberg text, never in the licence.
+    """
+    rxs = [(sid, locator, _heading_rx(heading)) for sid, locator, heading in headings]
+    all_starts = sorted({m.start() for _, _, rx in rxs for m in rx.finditer(text)})
+
+    def body_words(pos: int) -> int:
+        nxt = next((s for s in all_starts if s > pos), len(text))
+        return len(text[pos:nxt].split())
+
     spans: list[tuple[int, dict]] = []
-    for sid, locator, heading in headings:
-        # Prefer regex if it looks like one; else literal, case-insensitive
-        try:
-            m = re.search(heading, lower, re.I | re.M)
-        except re.error:
-            m = re.search(re.escape(heading), lower, re.I | re.M)
-        if not m:
+    for sid, locator, rx in rxs:
+        matches = [m.start() for m in rx.finditer(text)]
+        if not matches:
             continue
-        spans.append((m.start(), {"id": sid, "locator": locator, "heading": sid}))
+        pos = next((p for p in matches if body_words(p) >= min_body_words), matches[-1])
+        spans.append((pos, {"id": sid, "locator": locator, "heading": sid}))
     spans.sort()
+    tail = len(text)
+    if spans:
+        last = spans[-1][0]
+        for rx in ([_heading_rx(stop)] if stop else []) + [PG_END]:
+            m = rx.search(text, last + 1)
+            if m:
+                tail = min(tail, m.start())
     sections = []
     for i, (start, meta) in enumerate(spans):
-        end = spans[i + 1][0] if i + 1 < len(spans) else len(text)
+        end = spans[i + 1][0] if i + 1 < len(spans) else tail
         chunk = text[start:end]
         heading_line = chunk.split("\n", 1)[0].strip()
         paras = paragraphs(chunk)

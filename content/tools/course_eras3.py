@@ -151,7 +151,7 @@ def era_hellenistic():
                         ["lucretius-death"],
                         "Finish the Manual, then watch an emperor try to live it.",
                         src(PG, "https://www.gutenberg.org/ebooks/45109", "Enchiridion first half", "PG #45109"),
-                        txt("epictetus-enchiridion", "Enchiridion (use §§1–29)", "full"),
+                        txt("epictetus-enchiridion", "Enchiridion §§1–29", "excerpt", "part-1", "part-1"),
                     ),
                     A(
                         "epictetus-enchiridion-ii",
@@ -179,7 +179,7 @@ def era_hellenistic():
                         ["epictetus-enchiridion-i"],
                         "Marcus writes the same discipline from the other end of the social scale.",
                         src(PG, "https://www.gutenberg.org/ebooks/45109", "Enchiridion second half", "PG #45109"),
-                        txt("epictetus-enchiridion", "Enchiridion (use §§30–53)", "full"),
+                        txt("epictetus-enchiridion", "Enchiridion §§30–53", "excerpt", "part-2", "part-2"),
                     ),
                     A(
                         "marcus-meditations",
@@ -730,8 +730,8 @@ def era_early_modern():
                         "René Descartes",
                         "Discourse on the Method",
                         "John Veitch",
-                        "Parts I–IV (hosted file: Parts II–IV; read those as the method, morals, and cogito)",
-                        "Discourse Parts II–IV (Veitch); Part I if your edition has it",
+                        "Parts I–IV",
+                        "Discourse Parts I–IV (Veitch)",
                         50,
                         "The Discourse is the public story: reject what is only probable, follow rules of method, a provisional morality, then the cogito and God as the rescue of certainty. "
                         "It is easier than the Meditations and slightly more dangerous, because it sounds like a life-hack. It is not. It is a claim about what knowledge requires.",
@@ -747,7 +747,7 @@ def era_early_modern():
                         ["bacon-idols"],
                         "Meditations I–II: doubt, then the ‘I’ that doubts.",
                         src(PG, "https://www.gutenberg.org/ebooks/59", "Parts II–IV", "Veitch; PG #59"),
-                        txt("descartes-discourse", "Parts II–IV", "excerpt", "part-2", "part-4"),
+                        txt("descartes-discourse", "Parts I–IV", "excerpt", "part-1", "part-4"),
                     ),
                 ],
             },

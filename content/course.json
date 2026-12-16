@@ -289,7 +289,7 @@
               },
               "thinkerId": "thales",
               "difficulty": 1,
-              "wordCount": 12443
+              "wordCount": 12248
             }
           ],
           "thinkers": [
@@ -1215,9 +1215,9 @@
                 "id": "plato-euthyphro",
                 "path": "texts/plato-euthyphro.json",
                 "format": "json",
-                "scope": "full",
-                "start": null,
-                "end": null,
+                "scope": "excerpt",
+                "start": "dialogue",
+                "end": "dialogue",
                 "locator": "Stephanus 2a–16a"
               },
               "quiz": {
@@ -1321,7 +1321,7 @@
               },
               "thinkerId": "plato",
               "difficulty": 1,
-              "wordCount": 9331
+              "wordCount": 6765
             },
             {
               "id": "plato-apology",
@@ -1360,9 +1360,9 @@
                 "id": "plato-apology",
                 "path": "texts/plato-apology.json",
                 "format": "json",
-                "scope": "full",
-                "start": null,
-                "end": null,
+                "scope": "excerpt",
+                "start": "dialogue",
+                "end": "dialogue",
                 "locator": "Stephanus 17a–42a"
               },
               "quiz": {
@@ -1466,7 +1466,7 @@
               },
               "thinkerId": "plato",
               "difficulty": 1,
-              "wordCount": 16206
+              "wordCount": 11384
             },
             {
               "id": "plato-crito",
@@ -1505,9 +1505,9 @@
                 "id": "plato-crito",
                 "path": "texts/plato-crito.json",
                 "format": "json",
-                "scope": "full",
-                "start": null,
-                "end": null,
+                "scope": "excerpt",
+                "start": "dialogue",
+                "end": "dialogue",
                 "locator": "Stephanus 43a–54e"
               },
               "quiz": {
@@ -1594,7 +1594,7 @@
               },
               "thinkerId": "plato",
               "difficulty": 1,
-              "wordCount": 6701
+              "wordCount": 5358
             }
           ],
           "recapQuiz": {
@@ -1775,9 +1775,9 @@
                 "id": "plato-meno",
                 "path": "texts/plato-meno.json",
                 "format": "json",
-                "scope": "full",
-                "start": null,
-                "end": null,
+                "scope": "excerpt",
+                "start": "part-1",
+                "end": "part-1",
                 "locator": "Stephanus 70a–86c"
               },
               "quiz": {
@@ -1864,7 +1864,7 @@
               },
               "thinkerId": "plato",
               "difficulty": 2,
-              "wordCount": 22301
+              "wordCount": 7069
             },
             {
               "id": "plato-meno-knowledge",
@@ -1903,9 +1903,9 @@
                 "id": "plato-meno",
                 "path": "texts/plato-meno.json",
                 "format": "json",
-                "scope": "full",
-                "start": null,
-                "end": null,
+                "scope": "excerpt",
+                "start": "part-2",
+                "end": "part-2",
                 "locator": "Stephanus 86c–100b"
               },
               "quiz": {
@@ -1984,7 +1984,7 @@
               },
               "thinkerId": "plato",
               "difficulty": 2,
-              "wordCount": 22301
+              "wordCount": 5723
             }
           ],
           "thinkers": [
@@ -2707,7 +2707,7 @@
               },
               "thinkerId": "aristotle",
               "difficulty": 2,
-              "wordCount": 14593
+              "wordCount": 3317
             },
             {
               "id": "aristotle-physics-nature",
@@ -2749,7 +2749,7 @@
                 "scope": "excerpt",
                 "start": "phys-ii",
                 "end": "phys-ii",
-                "locator": "Physics Book II"
+                "locator": "Physics II.1–3"
               },
               "quiz": {
                 "id": "aristotle-physics-nature-quiz",
@@ -2835,7 +2835,7 @@
               },
               "thinkerId": "aristotle",
               "difficulty": 2,
-              "wordCount": 77371
+              "wordCount": 3230
             }
           ],
           "thinkers": [
@@ -2994,7 +2994,7 @@
               },
               "thinkerId": "aristotle",
               "difficulty": 2,
-              "wordCount": 8362
+              "wordCount": 8361
             },
             {
               "id": "aristotle-ne-virtue",
@@ -3114,7 +3114,7 @@
               },
               "thinkerId": "aristotle",
               "difficulty": 2,
-              "wordCount": 67485
+              "wordCount": 5898
             },
             {
               "id": "aristotle-metaphysics-wisdom",
@@ -3156,7 +3156,7 @@
                 "scope": "excerpt",
                 "start": "met-i",
                 "end": "met-iv",
-                "locator": "Metaphysics I and IV (openings)"
+                "locator": "Metaphysics I.1–2 and IV.1–2"
               },
               "quiz": {
                 "id": "aristotle-metaphysics-wisdom-quiz",
@@ -3242,7 +3242,7 @@
               },
               "thinkerId": "aristotle",
               "difficulty": 3,
-              "wordCount": 111904
+              "wordCount": 4049
             },
             {
               "id": "aristotle-posterior-analytics",
@@ -3362,7 +3362,7 @@
               },
               "thinkerId": "aristotle",
               "difficulty": 3,
-              "wordCount": 10461
+              "wordCount": 2499
             }
           ],
           "recapQuiz": {
@@ -3674,7 +3674,7 @@
               },
               "thinkerId": "epicurus",
               "difficulty": 1,
-              "wordCount": 1907
+              "wordCount": 1846
             },
             {
               "id": "lucretius-atoms",
@@ -3802,7 +3802,7 @@
               },
               "thinkerId": "lucretius",
               "difficulty": 2,
-              "wordCount": 34
+              "wordCount": 10237
             },
             {
               "id": "lucretius-death",
@@ -3947,7 +3947,7 @@
               },
               "thinkerId": "lucretius",
               "difficulty": 1,
-              "wordCount": 73780
+              "wordCount": 10501
             }
           ],
           "recapQuiz": {
@@ -4128,10 +4128,10 @@
                 "id": "epictetus-enchiridion",
                 "path": "texts/epictetus-enchiridion.json",
                 "format": "json",
-                "scope": "full",
-                "start": null,
-                "end": null,
-                "locator": "Enchiridion (use §§1–29)"
+                "scope": "excerpt",
+                "start": "part-1",
+                "end": "part-1",
+                "locator": "Enchiridion §§1–29"
               },
               "quiz": {
                 "id": "epictetus-enchiridion-i-quiz",
@@ -4209,7 +4209,7 @@
               },
               "thinkerId": "epictetus",
               "difficulty": 1,
-              "wordCount": 11192
+              "wordCount": 3724
             },
             {
               "id": "epictetus-enchiridion-ii",
@@ -4248,10 +4248,10 @@
                 "id": "epictetus-enchiridion",
                 "path": "texts/epictetus-enchiridion.json",
                 "format": "json",
-                "scope": "full",
-                "start": null,
-                "end": null,
-                "locator": "Enchiridion (use §§30–53)"
+                "scope": "excerpt",
+                "start": "part-2",
+                "end": "part-2",
+                "locator": "Enchiridion §§30–53"
               },
               "quiz": {
                 "id": "epictetus-enchiridion-ii-quiz",
@@ -4337,7 +4337,7 @@
               },
               "thinkerId": "epictetus",
               "difficulty": 1,
-              "wordCount": 11192
+              "wordCount": 3622
             },
             {
               "id": "marcus-meditations",
@@ -4744,7 +4744,7 @@
               },
               "thinkerId": "sextus-empiricus",
               "difficulty": 2,
-              "wordCount": 45976
+              "wordCount": 20262
             }
           ],
           "thinkers": [
@@ -5305,7 +5305,7 @@
               },
               "thinkerId": "augustine",
               "difficulty": 2,
-              "wordCount": 24825
+              "wordCount": 8125
             },
             {
               "id": "augustine-confessions-time",
@@ -5425,7 +5425,7 @@
               },
               "thinkerId": "augustine",
               "difficulty": 2,
-              "wordCount": 20593
+              "wordCount": 9501
             }
           ],
           "recapQuiz": {
@@ -5978,7 +5978,7 @@
               },
               "thinkerId": "averroes",
               "difficulty": 2,
-              "wordCount": 50944
+              "wordCount": 9702
             },
             {
               "id": "maimonides-guide",
@@ -6097,8 +6097,7 @@
                 ]
               },
               "thinkerId": "maimonides",
-              "difficulty": 2,
-              "wordCount": 25417
+              "difficulty": 2
             }
           ],
           "thinkers": [
@@ -6236,7 +6235,7 @@
               },
               "thinkerId": "aquinas",
               "difficulty": 2,
-              "wordCount": 5979
+              "wordCount": 5883
             },
             {
               "id": "aquinas-five-ways",
@@ -6381,7 +6380,7 @@
               },
               "thinkerId": "aquinas",
               "difficulty": 2,
-              "wordCount": 2929
+              "wordCount": 2833
             },
             {
               "id": "aquinas-natural-law",
@@ -6509,7 +6508,7 @@
               },
               "thinkerId": "aquinas",
               "difficulty": 2,
-              "wordCount": 7117
+              "wordCount": 6925
             }
           ],
           "recapQuiz": {
@@ -6800,7 +6799,7 @@
               },
               "thinkerId": "bacon",
               "difficulty": 1,
-              "wordCount": 9027
+              "wordCount": 9005
             },
             {
               "id": "descartes-discourse",
@@ -6810,8 +6809,8 @@
               "author": "René Descartes",
               "work": "Discourse on the Method",
               "translator": "John Veitch",
-              "selection": "Parts I–IV (hosted file: Parts II–IV; read those as the method, morals, and cogito)",
-              "pages": "Discourse Parts II–IV (Veitch); Part I if your edition has it",
+              "selection": "Parts I–IV",
+              "pages": "Discourse Parts I–IV (Veitch)",
               "estimatedMinutes": 50,
               "why": "The Discourse is the public story: reject what is only probable, follow rules of method, a provisional morality, then the cogito and God as the rescue of certainty. It is easier than the Meditations and slightly more dangerous, because it sounds like a life-hack. It is not. It is a claim about what knowledge requires.",
               "lookFor": [
@@ -6840,9 +6839,9 @@
                 "path": "texts/descartes-discourse.json",
                 "format": "json",
                 "scope": "excerpt",
-                "start": "part-2",
+                "start": "part-1",
                 "end": "part-4",
-                "locator": "Parts II–IV"
+                "locator": "Parts I–IV"
               },
               "quiz": {
                 "id": "descartes-discourse-quiz",
@@ -6928,7 +6927,7 @@
               },
               "thinkerId": "descartes",
               "difficulty": 1,
-              "wordCount": 23778,
+              "wordCount": 11532,
               "trackIds": [
                 "science-epistemology"
               ]
@@ -7868,7 +7867,7 @@
               },
               "thinkerId": "leibniz",
               "difficulty": 3,
-              "wordCount": 6780
+              "wordCount": 6404
             }
           ],
           "recapQuiz": {
@@ -8465,7 +8464,7 @@
               },
               "thinkerId": "locke",
               "difficulty": 2,
-              "wordCount": 27821
+              "wordCount": 12153
             }
           ],
           "recapQuiz": {
@@ -8618,7 +8617,7 @@
               "work": "An Essay Concerning Human Understanding",
               "translator": "n/a (English original)",
               "selection": "Book I, especially chs. 1–2",
-              "pages": "Essay Book I (hosted: I.2 onward in the file’s sections)",
+              "pages": "Essay I.1 (introduction) and I.2 (no innate speculative principles)",
               "estimatedMinutes": 45,
               "why": "No innate speculative or practical principles. Universal consent is a bad test, and children and ‘idiots’ are a better one. The mind begins as white paper. This is the charter of British empiricism. Descartes’ innate idea of God is in the dock.",
               "lookFor": [
@@ -8647,9 +8646,9 @@
                 "path": "texts/locke-essay.json",
                 "format": "json",
                 "scope": "excerpt",
-                "start": "i-2",
+                "start": "i-1",
                 "end": "i-2",
-                "locator": "Book I"
+                "locator": "Book I, chapters 1–2"
               },
               "quiz": {
                 "id": "locke-no-innate-quiz",
@@ -8727,7 +8726,7 @@
               },
               "thinkerId": "locke",
               "difficulty": 2,
-              "wordCount": 23
+              "wordCount": 9462
             },
             {
               "id": "locke-qualities",
@@ -8855,7 +8854,7 @@
               },
               "thinkerId": "locke",
               "difficulty": 2,
-              "wordCount": 185
+              "wordCount": 10458
             },
             {
               "id": "berkeley-principles",
@@ -9000,7 +8999,7 @@
               },
               "thinkerId": "berkeley",
               "difficulty": 2,
-              "wordCount": 12736
+              "wordCount": 12427
             }
           ],
           "recapQuiz": {
@@ -9261,8 +9260,7 @@
                 ]
               },
               "thinkerId": "hume",
-              "difficulty": 2,
-              "wordCount": 9374
+              "difficulty": 2
             },
             {
               "id": "hume-enquiry-causation",
@@ -9778,7 +9776,7 @@
               },
               "thinkerId": "hume",
               "difficulty": 2,
-              "wordCount": 28791
+              "wordCount": 12228
             }
           ],
           "recapQuiz": {
@@ -10094,7 +10092,7 @@
               },
               "thinkerId": "rousseau",
               "difficulty": 2,
-              "wordCount": 2027
+              "wordCount": 12330
             },
             {
               "id": "rousseau-contract-i",
@@ -10214,7 +10212,7 @@
               },
               "thinkerId": "rousseau",
               "difficulty": 2,
-              "wordCount": 673
+              "wordCount": 6572
             },
             {
               "id": "rousseau-contract-ii",
@@ -10342,7 +10340,7 @@
               },
               "thinkerId": "rousseau",
               "difficulty": 2,
-              "wordCount": 118614
+              "wordCount": 10216
             },
             {
               "id": "smith-moral-sentiments",
@@ -10749,7 +10747,6 @@
               },
               "thinkerId": "kant",
               "difficulty": 3,
-              "wordCount": 13226,
               "trackIds": [
                 "science-epistemology"
               ]
@@ -10792,7 +10789,7 @@
                 "path": "texts/kant-groundwork.json",
                 "format": "json",
                 "scope": "excerpt",
-                "start": "sec-1",
+                "start": "preface",
                 "end": "sec-1",
                 "locator": "Preface and First Section"
               },
@@ -10897,7 +10894,7 @@
               },
               "thinkerId": "kant",
               "difficulty": 2,
-              "wordCount": 12
+              "wordCount": 7578
             },
             {
               "id": "kant-groundwork-ii",
@@ -11042,7 +11039,7 @@
               },
               "thinkerId": "kant",
               "difficulty": 3,
-              "wordCount": 50
+              "wordCount": 15938
             }
           ],
           "recapQuiz": {
@@ -11329,7 +11326,7 @@
               },
               "thinkerId": "hegel",
               "difficulty": 3,
-              "wordCount": 3905
+              "wordCount": 3888
             },
             {
               "id": "schopenhauer-will",
@@ -11339,8 +11336,8 @@
               "author": "Arthur Schopenhauer",
               "work": "The World as Will and Idea",
               "translator": "R. B. Haldane and J. Kemp",
-              "selection": "Opening of Book I (world as idea) and Book II (world as will)",
-              "pages": "World as Will and Idea, openings of Books I–II",
+              "selection": "Book I §§1–3 (world as idea) and Book II §§17–22 (world as will)",
+              "pages": "World as Will and Idea, Book I §§1–3 and Book II §§17–22 (Haldane and Kemp)",
               "estimatedMinutes": 50,
               "why": "The world is my idea: Kant’s objects-as-appearances, said without Kant’s remaining optimism about practical reason. Beneath representation, will — blind striving, objectified in bodies and in nature. Nietzsche will twist this. For now, feel the metaphysical pessimism as a philosophical thesis, not a mood.",
               "lookFor": [
@@ -11371,7 +11368,7 @@
                 "scope": "excerpt",
                 "start": "book-i",
                 "end": "book-ii",
-                "locator": "Books I and II openings"
+                "locator": "Book I §§1–3; Book II §§17–22"
               },
               "quiz": {
                 "id": "schopenhauer-will-quiz",
@@ -11449,7 +11446,7 @@
               },
               "thinkerId": "schopenhauer",
               "difficulty": 2,
-              "wordCount": 191799
+              "wordCount": 10254
             }
           ],
           "thinkers": [
@@ -11477,7 +11474,7 @@
               "author": "John Stuart Mill",
               "work": "Utilitarianism",
               "translator": "n/a (English original)",
-              "selection": "Chapters I–II (hosted file emphasizes II; read I in any complete edition if II assumes it)",
+              "selection": "Chapters I–II",
               "pages": "Utilitarianism chs. I–II",
               "estimatedMinutes": 50,
               "why": "The right act promotes happiness. Mill’s defense against ‘swine’ is qualitative: some pleasures are higher, as competent judges attest. This is both a reply to Kant (consequences matter) and a reply to crude Bentham. Watch the competent-judge move: it is empirical in ambition and aristocratic in method.",
@@ -11507,9 +11504,9 @@
                 "path": "texts/mill-utilitarianism.json",
                 "format": "json",
                 "scope": "excerpt",
-                "start": "ch-2",
+                "start": "ch-1",
                 "end": "ch-2",
-                "locator": "Chapter II (and I if present)"
+                "locator": "Chapters I–II"
               },
               "quiz": {
                 "id": "mill-utilitarianism-quiz",
@@ -11612,7 +11609,7 @@
               },
               "thinkerId": "mill",
               "difficulty": 1,
-              "wordCount": 27584
+              "wordCount": 10897
             },
             {
               "id": "mill-liberty-harm",
@@ -11732,7 +11729,7 @@
               },
               "thinkerId": "mill",
               "difficulty": 1,
-              "wordCount": 22471
+              "wordCount": 22387
             },
             {
               "id": "mill-liberty-individuality",
@@ -11852,7 +11849,7 @@
               },
               "thinkerId": "mill",
               "difficulty": 1,
-              "wordCount": 22931
+              "wordCount": 8167
             }
           ],
           "recapQuiz": {
@@ -12110,7 +12107,7 @@
               },
               "thinkerId": "kierkegaard",
               "difficulty": 2,
-              "wordCount": 84282
+              "wordCount": 11855
             },
             {
               "id": "marx-manifesto",
@@ -12255,7 +12252,7 @@
               },
               "thinkerId": "marx",
               "difficulty": 1,
-              "wordCount": 7524
+              "wordCount": 7498
             }
           ],
           "thinkers": [
@@ -12396,8 +12393,7 @@
                 ]
               },
               "thinkerId": "nietzsche",
-              "difficulty": 2,
-              "wordCount": 32438
+              "difficulty": 2
             },
             {
               "id": "nietzsche-genealogy-ii",
@@ -12517,7 +12513,7 @@
               },
               "thinkerId": "nietzsche",
               "difficulty": 2,
-              "wordCount": 6046
+              "wordCount": 14579
             },
             {
               "id": "nietzsche-gay-science",
@@ -12932,7 +12928,7 @@
               },
               "thinkerId": "peirce",
               "difficulty": 2,
-              "wordCount": 8528
+              "wordCount": 8215
             },
             {
               "id": "james-pragmatism",
@@ -13052,7 +13048,7 @@
               },
               "thinkerId": "james",
               "difficulty": 1,
-              "wordCount": 52004
+              "wordCount": 13913
             },
             {
               "id": "james-will-to-believe",
@@ -13292,7 +13288,7 @@
               },
               "thinkerId": "dewey",
               "difficulty": 2,
-              "wordCount": 50255
+              "wordCount": 11754
             },
             {
               "id": "dubois-souls",
@@ -13412,7 +13408,7 @@
               },
               "thinkerId": "du-bois",
               "difficulty": 1,
-              "wordCount": 68892
+              "wordCount": 3087
             }
           ],
           "recapQuiz": {
@@ -13922,7 +13918,7 @@
               },
               "thinkerId": "russell",
               "difficulty": 2,
-              "wordCount": 8492
+              "wordCount": 8483
             },
             {
               "id": "tractatus-picture",

@@ -14,13 +14,9 @@
   "sections": [
     {
       "id": "i",
-      "locator": "I. Bourgeois and Proletarians",
-      "heading": "I",
+      "locator": "Preamble; I. Bourgeois and Proletarians",
+      "heading": "I. Bourgeois and Proletarians",
       "paragraphs": [
-        "I. BOURGEOIS AND PROLETARIANS",
-        "II. PROLETARIANS AND COMMUNISTS",
-        "III. SOCIALIST AND COMMUNIST LITERATURE",
-        "IV. POSITION OF THE COMMUNISTS IN RELATION TO THE VARIOUS EXISTING OPPOSITION PARTIES",
         "A spectre is haunting Europe—the spectre of Communism. All the Powers of old Europe have entered into a holy alliance to exorcise this spectre: Pope and Czar, Metternich and Guizot, French Radicals and German police-spies.",
         "Where is the party in opposition that has not been decried as Communistic by its opponents in power? Where is the Opposition that has not hurled back the branding reproach of Communism, against the more advanced opposition parties, as well as against its reactionary adversaries?",
         "Two things result from this fact.",
@@ -83,7 +79,7 @@
     {
       "id": "ii",
       "locator": "II. Proletarians and Communists",
-      "heading": "II",
+      "heading": "II. Proletarians and Communists",
       "paragraphs": [
         "PROLETARIANS AND COMMUNISTS",
         "In what relation do the Communists stand to the proletarians as a whole?",
